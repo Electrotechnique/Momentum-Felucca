@@ -169,17 +169,22 @@ static void leds(uint8_t r, uint8_t g)
     if (v == last)
         return;
     last = v;
+    // The 595s need the data settled before each clock edge: with no gap at 600 MHz they took the previous bit,
+    // and every LED showed its right-hand neighbour's state (Momentum's own driver is slow digitalWrite).
     digitalWriteFast(latchPin, LOW);
     for (int i = 0; i < 8; i++) {
         digitalWriteFast(dataPinR, (r & 0x80) != 0);
         digitalWriteFast(dataPinG, (g & 0x80) != 0);
         r <<= 1;
         g <<= 1;
+        delayNanoseconds(200);
         digitalWriteFast(clockPin, HIGH);
-        delayNanoseconds(50);
+        delayNanoseconds(200);
         digitalWriteFast(clockPin, LOW);
     }
+    delayNanoseconds(200);
     digitalWriteFast(latchPin, HIGH);
+    delayNanoseconds(200);
 }
 
 // --------------------------------------------------------------- buttons ---
@@ -371,6 +376,12 @@ static void devSerial()
     case 'C':
         Serial.printf("cpu %u%%\n", (unsigned)fel_cpu_pct());
         break;
+    case 'L': {                                  // the LED bytes the UI asks for (bit n = B(n+1))
+        uint8_t r, g;
+        fel_ui_leds(&r, &g);
+        Serial.printf("leds r %02x g %02x\n", r, g);
+        break;
+    }
     case 'R':                                    // a restart (a persistence check)
         SCB_AIRCR = 0x05FA0004;
         break;

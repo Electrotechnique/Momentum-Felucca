@@ -1,0 +1,195 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1500' height='1200' viewBox='0 0 1500 1200' font-family='Helvetica Neue, Arial, sans-serif'>
+<rect width='1500' height='1200' fill='#14171c'/>
+<text x='300' y='60' font-size='30' fill='#e9ecf1' font-weight='bold' text-anchor='start' >Momentum-Felucca: front panel</text>
+<text x='300' y='92' font-size='15' fill='#9aa3b2' font-weight='normal' text-anchor='start' >Felucca 1.8.6 on Momentum: what every control does in the new firmware (the original Momentum panel print differs).</text>
+<rect x='300' y='150' width='900' height='625' rx='42' fill='#1f5fbf' stroke='#174a96' stroke-width='4'/>
+<circle cx='328' cy='178' r='8' fill='#0d2240'/><path d='M323 178h10M328 173v10' stroke='#5a6b85' stroke-width='2'/>
+<circle cx='1172' cy='202' r='8' fill='#0d2240'/><path d='M1167 202h10M1172 197v10' stroke='#5a6b85' stroke-width='2'/>
+<circle cx='328' cy='450' r='8' fill='#0d2240'/><path d='M323 450h10M328 445v10' stroke='#5a6b85' stroke-width='2'/>
+<circle cx='1172' cy='590' r='8' fill='#0d2240'/><path d='M1167 590h10M1172 585v10' stroke='#5a6b85' stroke-width='2'/>
+<circle cx='328' cy='747' r='8' fill='#0d2240'/><path d='M323 747h10M328 742v10' stroke='#5a6b85' stroke-width='2'/>
+<circle cx='1172' cy='747' r='8' fill='#0d2240'/><path d='M1167 747h10M1172 742v10' stroke='#5a6b85' stroke-width='2'/>
+<circle cx='732' cy='612' r='8' fill='#0d2240'/><path d='M727 612h10M732 607v10' stroke='#5a6b85' stroke-width='2'/>
+<text x='400' y='186' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='middle' >USB Power</text>
+<text x='515' y='186' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='middle' >USB Host</text>
+<text x='695' y='186' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='middle' >Audio</text>
+<text x='940' y='186' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='middle' >MIDI In</text>
+<text x='1070' y='186' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='middle' >MIDI Out</text>
+<rect x='635' y='146' width='26' height='70' rx='3' fill='#0d1420'/><rect x='641' y='190' width='14' height='18' rx='2' fill='#c9a33a'/>
+<rect x='860' y='210' width='118' height='26' fill='none' stroke='#ffffff' stroke-width='2'/>
+<text x='919' y='229' font-size='17' fill='#ffffff' font-weight='normal' text-anchor='middle' letter-spacing='1'>ELECTRO</text>
+<rect x='978' y='210' width='148' height='26' fill='#ffffff'/>
+<text x='1052' y='229' font-size='17' fill='#1f5fbf' font-weight='normal' text-anchor='middle' letter-spacing='1'>TECHNIQUE</text>
+<text x='1126' y='270' font-size='34' fill='#ffffff' font-weight='normal' text-anchor='end' letter-spacing='3'>MOMENTUM</text>
+<text x='1126' y='294' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='end' letter-spacing='5' opacity='0.85'>FELUCCA</text>
+<rect x='592' y='312' width='276' height='214' rx='10' fill='#05070a' stroke='#0a0f18' stroke-width='3'/>
+<image x='602' y='323' width='256' height='192' href='data:image/png;base64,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'/>
+<circle cx='490' cy='330' r='60' fill='none' stroke='#ffffff' stroke-width='4' stroke-dasharray='none' opacity='0.95'/>
+<circle cx='490' cy='330' r='50' fill='#101317'/><circle cx='486' cy='324' r='34' fill='#262b33'/>
+<circle cx='486' cy='324' r='34' fill='none' stroke='#3a414c' stroke-width='2'/>
+<text x='486' y='330' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='middle' >TL</text>
+<circle cx='490' cy='510' r='60' fill='none' stroke='#ffa500' stroke-width='4' stroke-dasharray='none' opacity='0.95'/>
+<circle cx='490' cy='510' r='50' fill='#101317'/><circle cx='486' cy='504' r='34' fill='#262b33'/>
+<circle cx='486' cy='504' r='34' fill='none' stroke='#3a414c' stroke-width='2'/>
+<text x='486' y='510' font-size='15' fill='#ffa500' font-weight='bold' text-anchor='middle' >BL</text>
+<circle cx='1005' cy='372' r='60' fill='none' stroke='#84a6f7' stroke-width='4' stroke-dasharray='none' opacity='0.95'/>
+<circle cx='1005' cy='372' r='50' fill='#101317'/><circle cx='1001' cy='366' r='34' fill='#262b33'/>
+<circle cx='1001' cy='366' r='34' fill='none' stroke='#3a414c' stroke-width='2'/>
+<text x='1001' y='372' font-size='15' fill='#84a6f7' font-weight='bold' text-anchor='middle' >TR</text>
+<circle cx='1005' cy='548' r='60' fill='none' stroke='#ffff00' stroke-width='4' stroke-dasharray='none' opacity='0.95'/>
+<circle cx='1005' cy='548' r='50' fill='#101317'/><circle cx='1001' cy='542' r='34' fill='#262b33'/>
+<circle cx='1001' cy='542' r='34' fill='none' stroke='#3a414c' stroke-width='2'/>
+<text x='1001' y='548' font-size='15' fill='#ffff00' font-weight='bold' text-anchor='middle' >BR</text>
+<circle cx='1118' cy='432' r='29' fill='#0d2240'/><circle cx='1118' cy='432' r='26' fill='#14181e'/><circle cx='1115' cy='428' r='17' fill='#1d222a'/>
+<circle cx='1118' cy='542' r='29' fill='#0d2240'/><circle cx='1118' cy='542' r='26' fill='#14181e'/><circle cx='1115' cy='538' r='17' fill='#1d222a'/>
+<text x='1118' y='394' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >▲</text>
+<text x='1118' y='592' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >▼</text>
+<text x='1118' y='484' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='middle' >Track</text>
+<rect x='1082.0' y='492' width='72' height='22' rx='4' fill='#ffffff'/>
+<text x='1118' y='508' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >Volume</text>
+<path d='M1160 432 h8 V542 h-8' fill='none' stroke='#ffffff' stroke-width='2'/>
+<text x='1184' y='487.0' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='middle' transform='rotate(90 1184 487.0)'>Kbd</text>
+<circle cx='385' cy='628' r='7' fill='#dfe6ee' stroke='#8a96a6' stroke-width='1.5'/>
+<text x='385' y='656' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >Sound</text>
+<circle cx='385' cy='692' r='33' fill='#0d2240'/><circle cx='385' cy='692' r='30' fill='#14181e'/><circle cx='382' cy='688' r='21' fill='#1d222a'/>
+<rect x='354.0' y='730' width='62' height='22' rx='4' fill='#ffffff'/>
+<text x='385' y='746' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >Home</text>
+<text x='385' y='797' font-size='12' fill='#bcd0ee' font-weight='normal' text-anchor='middle' >B1</text>
+<circle cx='485' cy='628' r='7' fill='#dfe6ee' stroke='#8a96a6' stroke-width='1.5'/>
+<text x='485' y='656' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >LFO</text>
+<circle cx='485' cy='692' r='33' fill='#0d2240'/><circle cx='485' cy='692' r='30' fill='#14181e'/><circle cx='482' cy='688' r='21' fill='#1d222a'/>
+<rect x='454.0' y='730' width='62' height='22' rx='4' fill='#ffffff'/>
+<text x='485' y='746' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >Arp</text>
+<text x='485' y='797' font-size='12' fill='#bcd0ee' font-weight='normal' text-anchor='middle' >B2</text>
+<circle cx='585' cy='628' r='7' fill='#dfe6ee' stroke='#8a96a6' stroke-width='1.5'/>
+<text x='585' y='656' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >Env</text>
+<circle cx='585' cy='692' r='33' fill='#0d2240'/><circle cx='585' cy='692' r='30' fill='#14181e'/><circle cx='582' cy='688' r='21' fill='#1d222a'/>
+<rect x='554.0' y='730' width='62' height='22' rx='4' fill='#ffffff'/>
+<text x='585' y='746' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >Seq</text>
+<text x='585' y='797' font-size='12' fill='#bcd0ee' font-weight='normal' text-anchor='middle' >B3</text>
+<circle cx='685' cy='628' r='7' fill='#dfe6ee' stroke='#8a96a6' stroke-width='1.5'/>
+<text x='685' y='656' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >Scale</text>
+<circle cx='685' cy='692' r='33' fill='#0d2240'/><circle cx='685' cy='692' r='30' fill='#14181e'/><circle cx='682' cy='688' r='21' fill='#1d222a'/>
+<rect x='654.0' y='730' width='62' height='22' rx='4' fill='#ffffff'/>
+<text x='685' y='746' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >MIDI</text>
+<text x='685' y='797' font-size='12' fill='#bcd0ee' font-weight='normal' text-anchor='middle' >B4</text>
+<circle cx='785' cy='628' r='7' fill='#dfe6ee' stroke='#8a96a6' stroke-width='1.5'/>
+<text x='785' y='656' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >Voice</text>
+<circle cx='785' cy='692' r='33' fill='#0d2240'/><circle cx='785' cy='692' r='30' fill='#14181e'/><circle cx='782' cy='688' r='21' fill='#1d222a'/>
+<rect x='740.0' y='730' width='90' height='22' rx='4' fill='#ffffff'/>
+<text x='785' y='746' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >Settings</text>
+<text x='785' y='797' font-size='12' fill='#bcd0ee' font-weight='normal' text-anchor='middle' >B5</text>
+<circle cx='885' cy='628' r='7' fill='#dfe6ee' stroke='#8a96a6' stroke-width='1.5'/>
+<text x='885' y='656' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >FX</text>
+<circle cx='885' cy='692' r='33' fill='#0d2240'/><circle cx='885' cy='692' r='30' fill='#14181e'/><circle cx='882' cy='688' r='21' fill='#1d222a'/>
+<rect x='844.5' y='730' width='81' height='22' rx='4' fill='#ffffff'/>
+<text x='885' y='746' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >Perform</text>
+<text x='885' y='797' font-size='12' fill='#bcd0ee' font-weight='normal' text-anchor='middle' >B6</text>
+<circle cx='985' cy='628' r='7' fill='#dfe6ee' stroke='#8a96a6' stroke-width='1.5'/>
+<text x='985' y='656' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >Save</text>
+<circle cx='985' cy='692' r='33' fill='#0d2240'/><circle cx='985' cy='692' r='30' fill='#14181e'/><circle cx='982' cy='688' r='21' fill='#1d222a'/>
+<rect x='954.0' y='730' width='62' height='22' rx='4' fill='#ffffff'/>
+<text x='985' y='746' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >Undo</text>
+<text x='985' y='797' font-size='12' fill='#bcd0ee' font-weight='normal' text-anchor='middle' >B7</text>
+<circle cx='1085' cy='628' r='7' fill='#dfe6ee' stroke='#8a96a6' stroke-width='1.5'/>
+<text x='1085' y='656' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='middle' >Play</text>
+<circle cx='1085' cy='692' r='33' fill='#0d2240'/><circle cx='1085' cy='692' r='30' fill='#14181e'/><circle cx='1082' cy='688' r='21' fill='#1d222a'/>
+<rect x='1054.0' y='730' width='62' height='22' rx='4' fill='#ffffff'/>
+<text x='1085' y='746' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >Rec</text>
+<text x='1085' y='797' font-size='12' fill='#bcd0ee' font-weight='normal' text-anchor='middle' >B8</text>
+<text x='535.0' y='697' font-size='14' fill='#ffffff' font-weight='bold' text-anchor='middle' >Stop</text>
+<rect x='18' y='200' width='262' height='147' rx='8' fill='#1d2128' stroke='#ffffff' stroke-width='1.5'/>
+<text x='32' y='225' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='start' >TL encoder</text>
+<text x='32' y='250' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >MAIN: Track · push = mute</text>
+<text x='32' y='271' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >STEP: cursor · push = step on/off</text>
+<text x='32' y='292' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >STEP: hold push = LOCK (p-locks)</text>
+<text x='32' y='313' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Lists: select a row</text>
+<text x='32' y='334' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Name: move the cursor</text>
+<path d='M280 290 L430.66381882790216 321.0995728241853' stroke='#ffffff' stroke-width='1.5' fill='none'/><circle cx='430.66381882790216' cy='321.0995728241853' r='4' fill='#ffffff'/>
+<rect x='18' y='450' width='262' height='126' rx='8' fill='#1d2128' stroke='#ffa500' stroke-width='1.5'/>
+<text x='32' y='475' font-size='16' fill='#ffa500' font-weight='bold' text-anchor='start' >BL encoder</text>
+<text x='32' y='500' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >MAIN: Engine · push = EDIT 1</text>
+<text x='32' y='521' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >STEP: push = tie (drums: hit)</text>
+<text x='32' y='542' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Name: category · push = cancel</text>
+<text x='32' y='563' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Dialogs: push = no</text>
+<path d='M280 540 L431.7914499912801 524.55213750218' stroke='#ffa500' stroke-width='1.5' fill='none'/><circle cx='431.7914499912801' cy='524.55213750218' r='4' fill='#ffa500'/>
+<rect x='1222' y='150' width='262' height='105' rx='8' fill='#1d2128' stroke='#84a6f7' stroke-width='1.5'/>
+<text x='1236' y='175' font-size='16' fill='#84a6f7' font-weight='bold' text-anchor='start' >TR encoder</text>
+<text x='1236' y='200' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >MAIN: Tempo · push = tap tempo</text>
+<text x='1236' y='221' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >STEP: push = audition</text>
+<text x='1236' y='242' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Name: change the character</text>
+<path d='M1222 230 L1062.469577113269 354.7591268660193' stroke='#84a6f7' stroke-width='1.5' fill='none'/><circle cx='1062.469577113269' cy='354.7591268660193' r='4' fill='#84a6f7'/>
+<rect x='1222' y='380' width='262' height='126' rx='8' fill='#1d2128' stroke='#dfe6ee' stroke-width='1.5'/>
+<text x='1236' y='405' font-size='16' fill='#dfe6ee' font-weight='bold' text-anchor='start' >VOL ▲ / ▼ buttons</text>
+<text x='1236' y='430' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Tap: select track 1-4</text>
+<text x='1236' y='451' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Hold: master volume</text>
+<text x='1236' y='472' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Both together: Kbd. B1-B8 play</text>
+<text x='1236' y='493' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >C D E F G A B C, ▲ ▼ = octave</text>
+<path d='M1222 450 L1148 530' stroke='#dfe6ee' stroke-width='1.5' fill='none'/><circle cx='1148' cy='530' r='4' fill='#dfe6ee'/>
+<rect x='1222' y='600' width='262' height='126' rx='8' fill='#1d2128' stroke='#ffff00' stroke-width='1.5'/>
+<text x='1236' y='625' font-size='16' fill='#ffff00' font-weight='bold' text-anchor='start' >BR encoder</text>
+<text x='1236' y='650' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >MAIN: Sound · push = SOUNDS</text>
+<text x='1236' y='671' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >STEP: push = accent</text>
+<text x='1236' y='692' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Lists: push = the action shown</text>
+<text x='1236' y='713' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Dialogs, Name: push = yes / save</text>
+<path d='M1222 640 L1035.8697453256516 599.4495755427527' stroke='#ffff00' stroke-width='1.5' fill='none'/><circle cx='1035.8697453256516' cy='599.4495755427527' r='4' fill='#ffff00'/>
+<line x1='30' y1='825' x2='1470' y2='825' stroke='#2b3039' stroke-width='1.5'/>
+<text x='30' y='851' font-size='18' fill='#e9ecf1' font-weight='bold' text-anchor='start' >Reading the panel</text>
+<text x='30' y='898' font-size='16' fill='#ffffff' font-weight='bold' text-anchor='start' >Sound</text>
+<text x='130' y='898' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >tap: opens that group of pages</text>
+<rect x='34.0' y='913' width='62' height='22' rx='4' fill='#ffffff'/>
+<text x='65' y='929' font-size='14' fill='#1f5fbf' font-weight='bold' text-anchor='middle' >Home</text>
+<text x='130' y='929' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >hold (half a second)</text>
+<text x='30' y='965' font-size='15' fill='#ffffff' font-weight='bold' text-anchor='start' >Stop  Kbd</text>
+<text x='130' y='965' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >press the two buttons together</text>
+<text x='30' y='999' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Tap the shown group's button again: its next page.</text>
+<text x='30' y='1021' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Hold the shown group's hold button: back to MAIN.</text>
+<text x='30' y='1043' font-size='14' fill='#9aa3b2' font-weight='normal' text-anchor='start' >Encoders: turn = the value in the matching screen</text>
+<text x='30' y='1065' font-size='14' fill='#9aa3b2' font-weight='normal' text-anchor='start' >corner (ring colour). Push = default value, or the</text>
+<text x='30' y='1087' font-size='14' fill='#9aa3b2' font-weight='normal' text-anchor='start' >action shown. Faster turns take bigger steps.</text>
+<text x='30' y='1109' font-size='14' fill='#9aa3b2' font-weight='normal' text-anchor='start' >LEDs: red = tap group shown, green = hold group.</text>
+<text x='30' y='1131' font-size='14' fill='#9aa3b2' font-weight='normal' text-anchor='start' >B8: green playing, red armed, blinks in count-in.</text>
+<text x='520' y='851' font-size='18' fill='#e9ecf1' font-weight='bold' text-anchor='start' >Tap pages (red LED)</text>
+<text x='520' y='881' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Sound</text>
+<text x='598' y='881' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Edit 1 · Edit 2 · Filter · engine pages</text>
+<text x='520' y='903' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >LFO</text>
+<text x='598' y='903' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >LFO · LFO 2 · LFO Dest · Mod</text>
+<text x='520' y='925' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Env</text>
+<text x='598' y='925' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Env · Env Dest</text>
+<text x='520' y='947' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Scale</text>
+<text x='598' y='947' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Scale · Chord</text>
+<text x='520' y='969' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Voice</text>
+<text x='598' y='969' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Voice 1 · Voice 2 · Voice 3</text>
+<text x='520' y='991' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >FX</text>
+<text x='598' y='991' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >FX · Insert · Insert 2 · Slicer</text>
+<text x='520' y='1013' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' ></text>
+<text x='598' y='1013' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Delay · Reverb · Chorus</text>
+<text x='520' y='1035' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Save</text>
+<text x='598' y='1035' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Sounds · User · Project</text>
+<text x='520' y='1057' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Play</text>
+<text x='598' y='1057' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >play / stop</text>
+<text x='1010' y='851' font-size='18' fill='#e9ecf1' font-weight='bold' text-anchor='start' >Hold pages (green LED)</text>
+<text x='1010' y='881' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Home</text>
+<text x='1088' y='881' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Main · Mixer · Clock · Song</text>
+<text x='1010' y='903' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Arp</text>
+<text x='1088' y='903' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Arp · Arp 2</text>
+<text x='1010' y='925' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Seq</text>
+<text x='1088' y='925' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Step · Detail · Pattern · Automation</text>
+<text x='1010' y='947' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' ></text>
+<text x='1088' y='947' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >Tools · Phrases</text>
+<text x='1010' y='969' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >MIDI</text>
+<text x='1088' y='969' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >clock source, channels, MIDI out</text>
+<text x='1010' y='991' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Settings</text>
+<text x='1088' y='991' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >click, count-in, tune, USB level</text>
+<text x='1010' y='1013' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Perform</text>
+<text x='1088' y='1013' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >live FX: held buttons, encoders</text>
+<text x='1010' y='1035' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Undo</text>
+<text x='1088' y='1035' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >undo / redo the last edit</text>
+<text x='1010' y='1057' font-size='14' fill='#ffd36b' font-weight='bold' text-anchor='start' >Rec</text>
+<text x='1088' y='1057' font-size='14' fill='#e9ecf1' font-weight='normal' text-anchor='start' >arm recording on this track</text>
+<text x='1010' y='1089' font-size='13' fill='#9aa3b2' font-weight='normal' text-anchor='start' >PERFORM: B1-B5, B7, B8 hold the effects; ▲ ▼ switch bank; B6 exits.</text>
+<text x='1010' y='1109' font-size='13' fill='#9aa3b2' font-weight='normal' text-anchor='start' >A: Repeat 1/8, 1/16, 1/32, Reverse, LPF, HPF, Tape stop</text>
+<text x='1010' y='1129' font-size='13' fill='#9aa3b2' font-weight='normal' text-anchor='start' >B: Freeze, Oct up, Oct down, Flanger, Phaser, Rev/Echo throw</text>
+<text x='1010' y='1149' font-size='13' fill='#9aa3b2' font-weight='normal' text-anchor='start' >Encoders: Filter, Crush, Throw, Depth</text>
+<text x='30' y='1178' font-size='12' fill='#6c7686' font-weight='normal' text-anchor='start' >Felucca by Leo Kuroshita / Hügelton Instruments (GPL-3.0-only). Independent port; not supported by Hügelton.</text>
+</svg>

@@ -17,6 +17,10 @@ out, and audio to the I2S DAC and to USB audio, all at 44.1 kHz.
 
 ## Controls
 
+![Front panel](docs/front-panel.svg)
+
+`docs/front-panel.svg` is drawn by `tools/gen_panel_svg.py`.
+
 ### Buttons B1-B8
 
 A tap opens the group on the button's top label. A hold opens the group on its second label. Tapping the button of the

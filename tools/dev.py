@@ -6,7 +6,8 @@
   eE:C      turn encoder E (0 TL 1 TR 2 BL 3 BR) by C counts (4 a detent)
   pE / PE   push / hold-push encoder E          wMS   wait
   shot:F    the screen to F (PNG)               cpu   the render's load
-  nor       the flash store's self-test         reboot  restart, wait for the port again"""
+  nor       the flash store's self-test         leds  the LED bytes (bit n = B(n+1))
+  reboot    restart, wait for the port again"""
 import sys, time, serial
 from PIL import Image
 
@@ -50,8 +51,8 @@ def main():
             time.sleep(int(a[1:]) / 1000)
         elif a.startswith('shot:'):
             time.sleep(0.1); shot(s, a[5:])
-        elif a in ('cpu', 'nor'):
-            s.reset_input_buffer(); s.write(b'C' if a == 'cpu' else b'N'); print(s.readline().decode().strip())
+        elif a in ('cpu', 'nor', 'leds'):
+            s.reset_input_buffer(); s.write({'cpu': b'C', 'nor': b'N', 'leds': b'L'}[a]); print(s.readline().decode().strip())
         elif a == 'reboot':
             s.write(b'R'); s.close(); time.sleep(2)
             for _ in range(40):

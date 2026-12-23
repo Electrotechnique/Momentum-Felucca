@@ -1496,7 +1496,7 @@ static void mu_leds(uint8_t *r, uint8_t *g)
     for (b = 0; b < 7u; b++) {
         if (GRP_TAP[b] == mu.grp)
             rr |= (uint8_t)(1u << b);
-        if (GRP_HOLD[b] == mu.grp && !(mu.grp == G_HOME && mu_page()->kind == MK_MAIN))
+        if (GRP_HOLD[b] == mu.grp)                   /* (MAIN too: green = a hold group shown) */
             gg |= (uint8_t)(1u << b);
     }
     if (song.playing || seq_counting()) {
