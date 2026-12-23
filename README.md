@@ -28,7 +28,9 @@ Flash it like Momentum's own firmware, with TyUploader or Teensy Loader. The Mom
 
 ## Controls
 
-The front panel diagram above shows every control. `docs/front-panel.svg` is drawn by `tools/gen_panel_svg.py`.
+The front panel diagram above shows every control. It's also available as a PNG, [docs/front-panel.png](docs/front-panel.png)
+(3000x2400), for printing or sharing. `docs/front-panel.svg` is drawn by `tools/gen_panel_svg.py`; the PNG is the SVG
+rendered in a browser at 2x.
 
 ### Buttons B1-B8
 
