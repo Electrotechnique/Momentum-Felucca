@@ -103,7 +103,9 @@ CRCs are used, so no SD card is needed. Uploading a new build of this firmware k
 program stays under 14.7 MiB. During each 4 KiB erase (a save) the audio is silent for a few tens of milliseconds, as on
 the FM-1.
 
-To go back to the original Momentum firmware, flash its release hex (for example `MomentumV2_11.hex`) with Teensy Loader.
+To go back to the original Momentum firmware, use the [Momentum web flasher](https://electrotechnique.cc/flash/?synth=momentum),
+which installs the latest Momentum release from your browser. Or flash its release hex (for example `MomentumV2_11.hex`) with
+Teensy Loader.
 
 ## Building
 
