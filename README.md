@@ -20,8 +20,8 @@ out, and audio to the I2S DAC and to USB audio, all at 44.1 kHz.
 ## Download
 
 Get the latest firmware from the [releases page](https://github.com/Electrotechnique/Momentum-Felucca/releases/latest).
-The current release is [1.0](https://github.com/Electrotechnique/Momentum-Felucca/releases/tag/v1.0.0), file
-`momentum_felucca_V1_00.hex`.
+The current release is [1.0.1](https://github.com/Electrotechnique/Momentum-Felucca/releases/tag/v1.0.1), file
+`momentum_felucca_V1_01.hex`.
 
 Flash it like Momentum's own firmware, with TyUploader or Teensy Loader. The Momentum user manual covers both under
 "Flashing Firmware". To build it yourself, see [Building](#building).
