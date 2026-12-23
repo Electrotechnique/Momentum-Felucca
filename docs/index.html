@@ -2,6 +2,11 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+  // USB and serial access need HTTPS: the custom domain can serve this page over plain HTTP, so move to HTTPS.
+  if (location.protocol === 'http:' && !['localhost', '127.0.0.1'].includes(location.hostname))
+    location.replace('https:' + location.href.slice(5));
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Momentum-Felucca: flash firmware</title>
 <meta name="description" content="Install Momentum-Felucca on an Electrotechnique Momentum from Chrome or Edge, with no software to install.">
