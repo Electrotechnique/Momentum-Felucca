@@ -1387,6 +1387,8 @@ static void mu_frame(uint16_t *fb)
     const mgroup_t *gr;
     g_fb = fb;
     mu.frame++;
+    ui.frame++;                                      /* Felucca's frame count (ui_draw.c ui_draw): the scope and the
+                                                     * other animated graphs redraw on it (ui_graph.c graph_signature) */
     if (mu_page()->kind == MK_FEL && !mpage_ok(mu_page()))
         mu_open(mu.grp, mu.idx[mu.grp]);           /* (the engine changed: its pages) */
     p = mu_page();
