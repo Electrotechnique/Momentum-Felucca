@@ -1,0 +1,5 @@
+.pio/
+.vscode/
+test/host/out/
+test/host/shots/
+test/hw/
