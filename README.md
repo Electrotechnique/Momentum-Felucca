@@ -23,7 +23,10 @@ Get the latest firmware from the [releases page](https://github.com/Electrotechn
 The current release is [1.0.1](https://github.com/Electrotechnique/Momentum-Felucca/releases/tag/v1.0.1), file
 `momentum_felucca_V1_01.hex`.
 
-Flash it like Momentum's own firmware, with TyUploader or Teensy Loader. The Momentum user manual covers both under
+The easiest way to install it is the **[web flasher](https://electrotechnique.github.io/Momentum-Felucca/)**: connect
+Momentum by USB, open the page in Chrome, Edge or Opera on a computer, and click Flash. There's nothing to install.
+
+Or flash the hex like Momentum's own firmware, with TyUploader or Teensy Loader. The Momentum user manual covers both under
 "Flashing Firmware". To build it yourself, see [Building](#building).
 
 ## Controls
