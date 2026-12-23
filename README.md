@@ -15,6 +15,8 @@ Felucca's graphs (envelopes, the piano roll, the drum grid and so on) are drawn 
 What's kept from Momentum: USB MIDI device, USB host MIDI (a keyboard on the host port, hubs supported), TRS MIDI in and
 out, and audio to the I2S DAC and to USB audio, all at 44.1 kHz.
 
+![Momentum-Felucca front panel](docs/front-panel.svg)
+
 ## Download
 
 Get the latest firmware from the [releases page](https://github.com/Electrotechnique/Momentum-Felucca/releases/latest).
@@ -26,9 +28,7 @@ Flash it like Momentum's own firmware, with TyUploader or Teensy Loader. The Mom
 
 ## Controls
 
-![Front panel](docs/front-panel.svg)
-
-`docs/front-panel.svg` is drawn by `tools/gen_panel_svg.py`.
+The front panel diagram above shows every control. `docs/front-panel.svg` is drawn by `tools/gen_panel_svg.py`.
 
 ### Buttons B1-B8
 
